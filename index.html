@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pushpanjali PG | Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            @apply bg-gray-50 text-gray-800;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <div class="min-h-screen flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-4xl w-full space-y-12">
+            <!-- Header Section -->
+            <div class="text-center">
+                <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight text-gray-900">
+                    Pushpanjali PG
+                </h1>
+                <p class="mt-4 text-xl text-gray-600 font-medium">
+                    B.Tech in Computer Science and Engineering
+                </p>
+            </div>
+
+            <!-- About Section -->
+            <div class="bg-white shadow-xl rounded-xl p-8 md:p-12 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                <h2 class="text-3xl font-bold text-gray-900">About Me</h2>
+                <p class="mt-4 text-lg text-gray-600 leading-relaxed">
+                    I am a passionate and dedicated B.Tech student from Thrissur, Kerala. I am currently pursuing my degree in Computer Science and Engineering at Vidya Academy of Science and Technology. I am eager to learn and grow my skills in the field of technology.
+                </p>
+            </div>
+
+            <!-- Education Section -->
+            <div class="bg-white shadow-xl rounded-xl p-8 md:p-12 transition-all duration-300 transform hover:scale-105 hover:shadow-2xl">
+                <h2 class="text-3xl font-bold text-gray-900">Education</h2>
+                <div class="mt-6 space-y-4">
+                    <div class="flex items-start">
+                        <svg class="flex-shrink-0 h-6 w-6 text-indigo-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.5 2.5a1 1 0 001.414-1.414L11 9.586V6z" clip-rule="evenodd"></path>
+                        </svg>
+                        <div class="ml-3">
+                            <h3 class="text-xl font-semibold text-gray-900">B.Tech in Computer Science and Engineering</h3>
+                            <p class="mt-1 text-lg text-gray-600">Vidya Academy of Science and Technology</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <svg class="flex-shrink-0 h-6 w-6 text-indigo-500" fill="currentColor" viewBox="0 0 20 20" xmlns="http://www.w3.org/2000/svg">
+                            <path fill-rule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clip-rule="evenodd"></path>
+                        </svg>
+                        <div class="ml-3">
+                            <h3 class="text-xl font-semibold text-gray-900">Location</h3>
+                            <p class="mt-1 text-lg text-gray-600">Thrissur, Kerala</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-4">
+        <p>&copy; <span id="year"></span> Pushpanjali PG. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // Set the current year in the footer
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
